@@ -15,3 +15,16 @@ Additionally, it seeks to prevent excessive connection initiation (and therefore
 * realtime online statistics and debug output via WebSockets
 * Connection crash/death/reconnect detection and handling
 * IRC Client compatible
+
+# How to use
+Install python 3.4 (or compatible) with the required packages (list is coming soon™)
+
+Run TMoohI.py
+
+Connect the same way as you would for twitch
+
+Join channels:
+JOIN #channel - automatically detect chat server
+JOIN #channel@normal - join on normal chat
+JOIN #channel@event - join on event chat
+JOIN #channel@group - join on group chat
