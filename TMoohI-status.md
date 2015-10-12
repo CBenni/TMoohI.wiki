@@ -1,6 +1,6 @@
 TMoohI emits a global status periodically, which summarizes the state of the server. This page gives a breakdown of the values it provides
 Example data:
-{
+
     "since": 1444690084.363198,
     "queue": 0,
     "users": {
@@ -279,4 +279,3 @@ Example data:
             }
         }
     }
-}
