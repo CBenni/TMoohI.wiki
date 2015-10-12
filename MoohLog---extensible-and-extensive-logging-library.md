@@ -30,8 +30,36 @@ The `MoohLog` class is a logger that allows for any number of log writers, each 
         time.sleep(1)
 
 ## Filters
-tbc
-    
+MoohLog supports filters. These are represented by lists of objects, with a syntax inspired by pythons django: 
+
+    [{"event":"test","level__ge":10},{"type":"status"}]
+
+would accept all messages that are:
+    EITHER `test` events AND their `level` is greater or equal to 10 
+    OR which are messages with `type` status
+
+In other words, the filters are given in Conjunctive normal form.
+Adding a `!` in front of a filter name negates the result. If a filtered property does not exist, the result is taken to be false (true if negated).
+
+These are the available filters: 
+
+| filter       | description                            |
+|--------------|----------------------------------------|
+| ge           | greater or equal to (>=)               |
+| gt           | greater than (>)                       |
+| le           | lower or equal to (<=)                 |
+| lt           | lower than (<)                         |
+| eq           | equal numbers (==)                     |
+| ne           | non-equal numbers (!=)                 |
+| exact        | equality                               |
+| iexact       | case invariant equality                |
+| containedby  | string is contained by the comparison  |
+| icontainedby | case-invariant version of containedby  |
+| contains     | string contains comparison             |
+| icontains    | case-invariant version of contains     |
+| startswith   | value starts with the comparison value |
+| endswith     | value ends with the comparison value   |
+
     
     
     
