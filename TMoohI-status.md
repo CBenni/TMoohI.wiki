@@ -1,34 +1,34 @@
 TMoohI emits a global status periodically, which summarizes the state of the server. This page gives a breakdown of the values it provides
 Example data:
 
-    "since": 1444690084.363198,
-    "queue": 0,
-    "users": {
+    "since": 1444690084.363198, // time the user first connected
+    "queue": 0, // number of messages in the queue
+    "users": { // maps userkeys to user objects
         "cbenni/3909968": {
-            "ClientMessages": 0,
-            "nick": "cbenni",
-            "connections": {
+            "ClientMessages": 0, // total number of messages sent by clients
+            "nick": "cbenni", // twitch nick name
+            "connections": { // maps clusters to the connections that have been created to that cluster
                 "event": [],
                 "normal": [
                     {
-                        "server": "192.16.64.175:443",
-                        "id": "normal/cbenni #1",
-                        "connected": true,
-                        "channels": [
+                        "server": "192.16.64.175:443", // ip:port combination of the twitch chat (TMI) server
+                        "id": "normal/cbenni #1", // unique connection id
+                        "connected": true, // true if the connection connected successfully, false else.
+                        "channels": [ // list of channels joined by this connection
                             {
-                                "key": "#cbenni",
-                                "cluster": "normal",
-                                "data": {
-                                    "353": [
-                                        ":cbenni.tmi.twitch.tv 353 cbenni = #cbenni :cbenni",
-                                        "",
-                                        ":cbenni.tmi.twitch.tv",
-                                        "353",
-                                        [
+                                "key": "#cbenni", // channel key (either #channel or #channel@cluster)
+                                "cluster": "normal", // cluster
+                                "data": { // stateful channel information
+                                    "353": [ // parsed IRC message object
+                                        ":cbenni.tmi.twitch.tv 353 cbenni = #cbenni :cbenni", // full message in raw text format
+                                        "", // ircv3 data
+                                        ":cbenni.tmi.twitch.tv", // username/hostmask
+                                        "353", // command
+                                        [ // parameters
                                             "cbenni",
                                             "=",
                                             "#cbenni"
-                                        ],
+                                        ], // trailing data
                                         ":cbenni"
                                     ],
                                     "366": [
@@ -146,14 +146,14 @@ Example data:
                 ],
                 "group": []
             },
-            "clients": [
+            "clients": [ // list of clients connected into TMoohI
                 {
                     "since": 1444690095.649631,
                     "sent": 0
                 }
             ],
-            "TMIMessages": 0,
-            "channels": {
+            "TMIMessages": 0, // number of TMI messages processed
+            "channels": { // list of channels
                 "#cbenni": {
                     "key": "#cbenni",
                     "cluster": "normal",
