@@ -41,7 +41,7 @@ would accept all messages that are:
 In other words, the filters are given in Conjunctive normal form.
 Adding a `!` in front of a filter name negates the result. If a filtered property does not exist, the result is taken to be false (true if negated).
 
-These are the available filters: 
+These are the available filter comparators: 
 
 | filter       | description                            |
 |--------------|----------------------------------------|
@@ -51,7 +51,7 @@ These are the available filters:
 | lt           | lower than (<)                         |
 | eq           | equal numbers (==)                     |
 | ne           | non-equal numbers (!=)                 |
-| exact        | equality                               |
+| exact        | equality (default)                     |
 | iexact       | case invariant equality                |
 | containedby  | string is contained by the comparison  |
 | icontainedby | case-invariant version of containedby  |
