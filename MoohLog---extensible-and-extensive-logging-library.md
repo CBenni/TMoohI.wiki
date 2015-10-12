@@ -43,7 +43,7 @@ Adding a `!` in front of a filter name negates the result. If a filtered propert
 
 These are the available filter comparators: 
 
-| filter       | description                            |
+| comparator   | description                            |
 |--------------|----------------------------------------|
 | ge           | greater or equal to (>=)               |
 | gt           | greater than (>)                       |
