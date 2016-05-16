@@ -20,5 +20,8 @@ Install python 3.4 (or compatible) with the required packages (see README.txt) a
 
 # Command line arguments:
 optional arguments:
-  `-h, --help`       show this help message and exit
-  `--config CONFIG`  Config file in YAML format (see config.default.yaml)
+
+```
+  -h, --help       show this help message and exit
+  --config CONFIG  Config file in YAML format (see config.default.yaml)
+```
