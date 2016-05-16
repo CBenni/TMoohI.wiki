@@ -17,3 +17,8 @@ Additionally, it seeks to prevent excessive connection initiation (and therefore
 
 # How to use
 Install python 3.4 (or compatible) with the required packages (see README.txt) and run `python TMoohI.py`
+
+# Command line arguments:
+optional arguments:
+  `-h, --help`       show this help message and exit
+  `--config CONFIG`  Config file in YAML format (see config.default.yaml)
